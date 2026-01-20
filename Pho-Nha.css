@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+  font-family: "Inter", sans-serif;
+}
+
+header{
+    background-color: #c0392b;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+
+.info{
+    width: 1920px;
+    display: flex;
+    margin: 10px auto;
+}
+
+nav{
+    padding: 5px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 18px;
+        }
